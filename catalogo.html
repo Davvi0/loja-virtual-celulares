@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catálogo — iPhones, Xiaomi, smartwatches e acessórios | Prime Cell</title>
+  <meta name="description" content="Catálogo da Prime Cell: iPhones lacrados e seminovos, Xiaomi e Realme, smartwatches, fones de ouvido, acessórios e perfumes. Compre pelo WhatsApp.">
+  <meta name="theme-color" content="#09090a">
+  <link rel="canonical" href="/catalogo.html">
+  <meta property="og:title" content="Catálogo | Prime Cell">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/shop.css">
+  <script type="module" src="assets/js/pages/catalog.js"></script>
+</head>
+<body data-page="catalog">
+  <main id="conteudo">
+    <section class="page-hero cat-hero grain">
+      <div class="page-hero__glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <nav class="crumbs mono" aria-label="Você está em"><a href="index.html">Início</a><span>/</span><span>Catálogo</span></nav>
+        <div class="cat-hero__row">
+          <h1 class="lines" data-cat-title><span><span>Catálogo</span></span></h1>
+          <p class="cat-hero__count" aria-live="polite"><b data-count>0</b>produtos encontrados</p>
+        </div>
+        <label class="mobile-search">
+          <span class="sr-only">Buscar no catálogo</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+          <input class="input" type="search" placeholder="Buscar modelo, cor, marca…" data-q-mobile>
+        </label>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="cat-rail" role="group" aria-label="Categorias" data-cat-rail></div>
+    </div>
+
+    <div class="toolbar">
+      <div class="wrap toolbar__in">
+        <label class="toolbar__search">
+          <span class="sr-only">Buscar no catálogo</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+          <input class="input" type="search" placeholder="Buscar modelo, cor, marca…" data-q>
+        </label>
+        <span class="toolbar__spacer"></span>
+        <button class="btn btn--ghost btn--sm toolbar__filter" type="button" data-open-filters aria-controls="filters">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+          Filtros <span data-filter-n></span>
+        </button>
+        <label class="sr-only" for="sort">Ordenar por</label>
+        <select class="input toolbar__sort" id="sort" data-sort>
+          <option value="relevancia">Relevância</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="novidades">Novidades</option>
+          <option value="az">Nome (A–Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="wrap shop">
+      <form class="filters" id="filters" data-filters aria-label="Filtros" role="dialog">
+        <div class="filters__head"><h2>Filtros</h2><button class="icon-btn" type="button" data-close-filters aria-label="Fechar filtros"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+        <fieldset data-f="cond"><legend>Condição</legend></fieldset>
+        <fieldset data-f="brand"><legend>Marca</legend></fieldset>
+        <fieldset data-f="stock"><legend>Disponibilidade</legend></fieldset>
+        <fieldset data-f="offer"><legend>Preço</legend></fieldset>
+        <button class="filters__reset" type="button" data-reset>Limpar filtros</button>
+        <button class="btn btn--block filters__apply" type="button" data-close-filters>Ver resultados</button>
+      </form>
+
+      <div>
+        <div class="active-filters" data-active></div>
+        <div class="grid" data-grid aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="scrim" data-filters-scrim></div>
+  </main>
+</body>
+</html>
